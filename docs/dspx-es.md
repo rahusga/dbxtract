@@ -22,7 +22,7 @@ Necesitas DSPX con una licencia o un periodo de prueba activo que permita crear 
 
 Abre másteres **RGB lineales con el mosaico de Bayer ya interpolado**, todos del mismo sensor. Dales nombres distintos. Si usas varios, regístralos antes sobre la misma cuadrícula de píxeles, también para HO + SH. El mismo tamaño no garantiza el registro.
 
-![Másteres HO, SO y SH de NGC 281](../assets/ngc281/masters.jpg)
+![Másteres de NGC 281 en DSPX, de izquierda a derecha, HO, SO y SH](../assets/dspx/masters.webp)
 
 *De izquierda a derecha, HO, SO y SH. Asigna cada vista según el filtro empleado.*
 
@@ -75,9 +75,9 @@ Se utilizaron tres másteres registrados de **2759 × 2712**, el perfil de fábr
 
 **Los 29 929 632 valores coincidieron bit a bit con Siril Beta 3.** Cero diferencias y cero valores no finitos. Se compararon los planos lineales en el mismo orden de filas, sin tolerancia numérica. Las cabeceras FITS diferían.
 
-![Comparativa publicada de NGC 281 con Hα y SII arriba, OIII y Hβ abajo](../assets/ngc281/lines.jpg)
+![NGC 281 en DSPX con Hα y SII arriba y OIII y Hβ abajo](../assets/dspx/masters_results.webp)
 
-*En la [galería del proyecto](guia.md#hβ) aparecen Hα y SII arriba y OIII y Hβ abajo. El estirado permite apreciar las estructuras. La comparación numérica se hizo sobre los valores lineales originales.*
+*DSPX muestra Hα y SII en la fila superior y OIII y Hβ en la inferior. El estirado de pantalla permite apreciar las estructuras débiles. La comparación se hizo con los valores lineales originales.*
 
 La coincidencia acredita que ambas implementaciones reprodujeron el mismo resultado para estas entradas y esta configuración. No mide la exactitud física ni establece equivalencia para otros objetos, sensores, métodos, versiones o sistemas operativos.
 

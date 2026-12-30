@@ -22,7 +22,7 @@ You need DSPX with a licence or active trial that allows new image documents. Th
 
 Open **linear, demosaiced RGB** masters from the same sensor. Use distinct view names. Register multiple masters to the same pixel grid before extraction, including HO + SH. Matching dimensions do not guarantee registration.
 
-![Three NGC 281 masters in HO, SO and SH order](../assets/ngc281/masters.jpg)
+![NGC 281 masters in DSPX, from left to right, HO, SO and SH](../assets/dspx/masters.webp)
 
 *Left to right, HO, SO and SH. Assign each view by the filter used for that master.*
 
@@ -75,9 +75,9 @@ Three registered **2759 × 2712** masters, HO, SO and SH, were processed with th
 
 **All 29,929,632 values matched Siril Beta 3 bit for bit.** There were zero differences and zero non-finite values. The comparison used the linear pixel planes in the same row order, without a numerical tolerance. The FITS headers differed.
 
-![Previously published NGC 281 line comparison, with Hα and SII above OIII and Hβ](../assets/ngc281/lines.jpg)
+![NGC 281 in DSPX with Hα and SII on the top row and OIII and Hβ on the bottom row](../assets/dspx/masters_results.webp)
 
-*The project’s [illustrated gallery](guide.md#hβ) shows Hα and SII above OIII and Hβ. Display stretches help reveal structure. The numerical comparison used the original linear values.*
+*DSPX displays Hα and SII on the top row and OIII and Hβ on the bottom row. The screen stretch reveals faint structures. The comparison used the original linear values.*
 
 This establishes reproducibility between these two implementations for this input and configuration. It does not measure physical accuracy or establish equivalence for other targets, sensors, methods, host versions or operating systems.
 
