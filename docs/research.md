@@ -11,7 +11,8 @@ One question guiding development is how to recover weak OIII when Hα is much st
 ## Development priorities
 
 - Collect Linux and macOS feedback on [Siril 1.7](siril.md).
-- Explore a DSPX edition and a standalone application.
+- Extend [the NGC 281 comparison in DSPX](dspx.md#ngc-281) to other configurations.
+- Explore a standalone application.
 - Document the conditions under which extraction methods have been evaluated.
 
 ## Publications and citation

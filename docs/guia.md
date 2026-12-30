@@ -1,4 +1,4 @@
-﻿[DBXtract](es.md) · [English](guide.md) · [Siril](siril.md) · [Investigación](research.md)
+﻿[DBXtract](es.md) · [English](guide.md) · [Siril](siril.md) · [DSPX](dspx-es.md) · [Investigación](research.md)
 
 # NGC 281 · De los filtros de doble banda a la paleta HSBO
 
@@ -60,6 +60,10 @@ Empieza con el perfil de fábrica. **Customize formula** permite modificar los v
 La versión 1.0.1 del repositorio de Siril tiene un flujo distinto. En la versión 1.7 guarda primero los másteres FITS o XISF. Cada sesión comienza en IMX 571. Selecciona la cámara real y carga los archivos. Si un máster declara otro sensor, corrige el perfil sin volver a elegir el archivo. Los coeficientes son de consulta.
 
 Confirma linealidad y unidades, elige **Destination** y abre **Review extraction**. Cambiar solo el destino conserva la confirmación. Revisa las advertencias de registro y WCS. La salida se guarda en una carpeta numerada con un FITS Float32 por línea, sin heredar WCS. **Close** mantiene la vista actual. **Open in Siril** puede sustituirla tras pedir permiso.
+
+### DSPX 1.7 · Beta 1
+
+Abre en DSPX los másteres RGB ya registrados. Selecciona las vistas en el [formulario de DBXtract](dspx-es.md) y comprueba el sensor. Para NGC 281 usamos IMX 533, Adaptive with scaling y SO como referencia de ambas integraciones. Cierra el mensaje de resultados para abrir los documentos monocromos sin guardar. Consulta la [comparación de los cuatro planos con Siril](dspx-es.md#ngc-281).
 
 ### Integración de líneas compartidas
 

@@ -6,7 +6,7 @@
 
 DBXtract estimates individual emission lines from dual-band images captured with a one-shot colour camera. Start with one open master for two lines, or combine up to three masters for Hα, OIII, SII and Hβ. Each line opens as a separate monochrome Float32 document in DSPX.
 
-[Project releases](https://github.com/rahusga/dbxtract/releases) · [Choose your masters](#choose-your-masters) · [NGC 281](#ngc-281) · [Troubleshooting](#troubleshooting)
+[Download Beta 1](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.1) · [Choose your masters](#choose-your-masters) · [NGC 281](#ngc-281) · [Troubleshooting](#troubleshooting)
 
 ## Install
 

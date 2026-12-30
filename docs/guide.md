@@ -1,4 +1,4 @@
-﻿[DBXtract](../README.md) · [Español](guia.md) · [Siril](siril.md) · [Research](research.md)
+﻿[DBXtract](../README.md) · [Español](guia.md) · [Siril](siril.md) · [DSPX](dspx.md) · [Research](research.md)
 
 # NGC 281 · From dual-band masters to HSBO
 
@@ -60,6 +60,10 @@ Start with the factory profile. **Customize formula** lets you edit profile valu
 The 1.0.1 edition in the Siril catalogue uses a different workflow. For 1.7, save your FITS or XISF masters first. Each session starts with IMX 571. Choose the actual sensor and load the files. If a master identifies a different sensor, correct the profile without selecting the file again. Coefficients are read-only.
 
 Confirm linearity and units, choose **Destination** and open **Review extraction**. Changing only the destination keeps the confirmation. Review the registration and WCS warnings. The numbered output folder contains one Float32 FITS file per line without inherited WCS. **Close** leaves the current view in place. **Open in Siril** may replace it after confirmation.
+
+### DSPX 1.7 · Beta 1
+
+Open the registered RGB masters in DSPX. In the [DBXtract form](dspx.md), select the views and check the sensor. For NGC 281 we used IMX 533, Adaptive with scaling and SO as reference for both integrations. Close the results message to open the unsaved monochrome documents. See the [four-plane comparison with Siril](dspx.md#ngc-281).
 
 ### Integrating shared lines
 
