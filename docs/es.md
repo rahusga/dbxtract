@@ -18,8 +18,8 @@ DBXtract estima la señal de cada línea de emisión a partir de imágenes tomad
 
 | Plataforma | Estado | Primeros pasos |
 | --- | --- | --- |
-| **PixInsight** | 1.7 disponible | [Descarga](https://dbxtract.astrocitas.com/) · [Referencia de PixInsight](https://suite.astrocitas.com/DBXtract.html) |
-| **Siril** | 1.0.1 disponible · 1.7 en preparación | Busca DBXtract en **Scripts → Get Scripts → Processing**. [Cambios previstos](siril.md) |
+| **PixInsight** | [1.7.1](https://github.com/rahusga/dbxtract/releases/tag/pixinsight-v1.7.1) | [Descarga e instalación](https://github.com/rahusga/dbxtract/releases/tag/pixinsight-v1.7.1) · [Referencia de PixInsight](https://suite.astrocitas.com/DBXtract.html) |
+| **Siril** | [1.7](https://github.com/rahusga/dbxtract/releases/tag/siril-v1.7) | [Descarga directa](https://github.com/rahusga/dbxtract/releases/tag/siril-v1.7) · [Diferencias con 1.0.1 del catálogo](siril.md) |
 | **DSPX** | Prevista | Aún sin descarga |
 | **Aplicación independiente** | Prevista | Aún sin descarga |
 

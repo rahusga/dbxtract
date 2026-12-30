@@ -18,8 +18,8 @@ DBXtract estimates individual emission lines from dual-band images captured with
 
 | Platform | Status | Where to start |
 | --- | --- | --- |
-| **PixInsight** | 1.7 available | [Download](https://dbxtract.astrocitas.com/) · [PixInsight reference](https://suite.astrocitas.com/DBXtract.html) |
-| **Siril** | 1.0.1 available · 1.7 in preparation | In Siril, open **Scripts → Get Scripts** and look for DBXtract under **Processing**. [Compare the workflows](docs/siril.md) |
+| **PixInsight** | [1.7.1](https://github.com/rahusga/dbxtract/releases/tag/pixinsight-v1.7.1) | [Download and install](https://github.com/rahusga/dbxtract/releases/tag/pixinsight-v1.7.1) · [PixInsight reference](https://suite.astrocitas.com/DBXtract.html) |
+| **Siril** | [1.7](https://github.com/rahusga/dbxtract/releases/tag/siril-v1.7) | [Direct download](https://github.com/rahusga/dbxtract/releases/tag/siril-v1.7) · [Compare with catalogue version 1.0.1](docs/siril.md) |
 | **DSPX** | Planned | No download yet |
 | **Standalone** | Planned | No download yet |
 

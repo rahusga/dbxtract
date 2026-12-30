@@ -10,7 +10,7 @@ One question guiding development is how to recover weak OIII when Hα is much st
 
 ## Development priorities
 
-- Bring the three filter combinations to Siril and document the migration from 1.0.1.
+- Collect Linux and macOS feedback on [Siril 1.7](siril.md).
 - Explore a DSPX edition and a standalone application.
 - Document the conditions under which extraction methods have been evaluated.
 

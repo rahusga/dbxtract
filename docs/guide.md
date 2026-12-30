@@ -47,15 +47,17 @@ The sensor coefficients were calculated from quantum efficiency (QE) curves publ
 
 ## Extraction
 
-### PixInsight 1.7
+### PixInsight 1.7.1
 
 Open the RGB views and select **Camera Sensor**. Assign each view to its filter pair. For the three-master workflow, select HO, SO and SH. Leave unused inputs empty.
 
 Start with the factory profile. **Customize formula** lets you edit profile values. For a palette comparison, keep those values fixed and change the colour assignments after extraction. For shared lines, choose an **Integration Method**. Click **Extract** and identify the monochrome views before combining them.
 
-### Siril 1.7 · Release candidate
+### Siril 1.7
 
-The current 1.0.1 edition uses a different workflow. For 1.7, save your FITS or XISF masters first. Each session starts with IMX 571. Choose the actual sensor and load the files. If a master identifies a different sensor, correct the profile without selecting the file again. Coefficients are read-only.
+[DBXtract 1.7 for Siril](https://github.com/rahusga/dbxtract/releases/tag/siril-v1.7)
+
+The 1.0.1 edition in the Siril catalogue uses a different workflow. For 1.7, save your FITS or XISF masters first. Each session starts with IMX 571. Choose the actual sensor and load the files. If a master identifies a different sensor, correct the profile without selecting the file again. Coefficients are read-only.
 
 Confirm linearity and units, choose **Destination** and open **Review extraction**. Changing only the destination keeps the confirmation. Review the registration and WCS warnings. The numbered output folder contains one Float32 FITS file per line without inherited WCS. **Close** leaves the current view in place. **Open in Siril** may replace it after confirmation.
 
@@ -128,6 +130,6 @@ To isolate the effect of Hβ on colour, start with SHO and replace only Hα in g
 
 - [Earlier PixInsight reference](https://suite.astrocitas.com/DBXtract.html)
 - [DBXtract 1.5 video by Astrocitas, in Spanish](https://youtu.be/BrcsTmowvdg)
-- [Suite Astrocitas for PixInsight](https://dbxtract.astrocitas.com/)
+- [DBXtract 1.7.1 for PixInsight](https://github.com/rahusga/dbxtract/releases/tag/pixinsight-v1.7.1)
 
 *The images are historical PixInsight examples of NGC 281. The controls described here are for 1.7. The images have not been re-extracted or recoloured for this guide.*
