@@ -6,7 +6,7 @@
 
 DBXtract estima la señal de cada línea de emisión a partir de imágenes tomadas con una cámara a color (OSC) y filtros de doble banda. Con un máster abierto puedes extraer dos líneas. Con tres puedes obtener Hα, OIII, SII y Hβ. DSPX abre cada línea en un documento monocromo Float32 independiente.
 
-[Versiones publicadas](https://github.com/rahusga/dbxtract/releases) · [Actualizar desde Beta 1](#actualizar-desde-beta-1) · [Editor de coeficientes](#editor-de-coeficientes) · [NGC 281](#ngc-281) · [Resolver problemas](#resolver-problemas)
+[Descargar Beta 2](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.2) · [Actualizar desde Beta 1](#actualizar-desde-beta-1) · [Editor de coeficientes](#editor-de-coeficientes) · [NGC 281](#ngc-281) · [Resolver problemas](#resolver-problemas)
 
 **Novedades de Beta 2.** El formulario nativo de DPL 0.4 permite consultar y editar la respuesta espectral de los 17 sensores. Puedes revisar los cambios antes de extraer las líneas y comprobar en los resultados cuáles se aplicaron. Se conservan las fórmulas de extracción, los perfiles y las escalas de fábrica.
 

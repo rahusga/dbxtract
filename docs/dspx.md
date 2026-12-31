@@ -6,7 +6,7 @@
 
 DBXtract estimates individual emission lines from dual-band images captured with a one-shot colour camera. Start with one open master for two lines, or combine up to three masters for Hα, OIII, SII and Hβ. Each line opens as a separate monochrome Float32 document in DSPX.
 
-[Published releases](https://github.com/rahusga/dbxtract/releases) · [Upgrade from Beta 1](#upgrade-from-beta-1) · [Coefficient editor](#coefficient-editor) · [NGC 281](#ngc-281) · [Troubleshooting](#troubleshooting)
+[Download Beta 2](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.2) · [Upgrade from Beta 1](#upgrade-from-beta-1) · [Coefficient editor](#coefficient-editor) · [NGC 281](#ngc-281) · [Troubleshooting](#troubleshooting)
 
 **New in Beta 2.** The native DPL 0.4 form lets you inspect and edit the spectral response of all 17 sensors. You can check changes before extraction and trace them in the results. The extraction formulas, factory profiles and sensor scaling factors are unchanged.
 
