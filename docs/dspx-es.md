@@ -8,7 +8,7 @@ Extrae hasta cuatro líneas de emisión a partir de uno, dos o tres másteres de
 
 [Instalación](#instalación) · [Actualizar desde Beta 2](#actualizar-desde-beta-2) · [Reutilizar ajustes](#reutilizar-ajustes) · [Editor de coeficientes](#editor-de-coeficientes) · [Astrometría](#astrometría) · [NGC 281](#ngc-281)
 
-[Publicaciones](https://github.com/rahusga/dbxtract/releases) · [Beta 2](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.2) · [Guía de Beta 2](https://github.com/rahusga/dbxtract/blob/dspx-v1.7-beta.2/docs/dspx-es.md) · [Beta 1 · DPL 0.3](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.1)
+[Descargar Beta 3](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.3) · [Beta 2](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.2) · [Guía de Beta 2](https://github.com/rahusga/dbxtract/blob/dspx-v1.7-beta.2/docs/dspx-es.md) · [Beta 1 · DPL 0.3](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.1)
 
 ## Novedades de Beta 3
 

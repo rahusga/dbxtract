@@ -61,9 +61,9 @@ The 1.0.1 edition in the Siril catalogue uses a different workflow. For 1.7, sav
 
 Confirm linearity and units, choose **Destination** and open **Review extraction**. Changing only the destination keeps the confirmation. Review the registration and WCS warnings. The numbered output folder contains one Float32 FITS file per line without inherited WCS. **Close** leaves the current view in place. **Open in Siril** may replace it after confirmation.
 
-### DSPX 1.7 · Beta 2
+### DSPX 1.7 · Beta 3
 
-Open the registered RGB masters in DSPX. In the [DBXtract form](dspx.md), check the view names and sensor. For NGC 281 we used IMX 533, **Use custom coefficients** off, Adaptive with scaling and SO as reference for both integrations. Close the results message to open the unsaved monochrome documents. See the [coefficient editor](dspx.md#coefficient-editor) and the [four-plane comparison](dspx.md#ngc-281).
+Open the registered RGB masters in DSPX. In the [DBXtract form](dspx.md), check the view names and sensor. For NGC 281 we used IMX 533, **Use custom coefficients** off, Adaptive with scaling and SO as reference for both integrations. Close the results message to open the unsaved monochrome documents. See the [coefficient editor](dspx.md#coefficient-editor) and the [four-line example](dspx.md#ngc-281).
 
 ### Integrating shared lines
 

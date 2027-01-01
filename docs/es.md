@@ -20,7 +20,7 @@ DBXtract estima la señal de cada línea de emisión a partir de imágenes tomad
 | --- | --- | --- |
 | **PixInsight** | [1.7.1](https://github.com/rahusga/dbxtract/releases/tag/pixinsight-v1.7.1) | [Descarga e instalación](https://github.com/rahusga/dbxtract/releases/tag/pixinsight-v1.7.1) · [Referencia de PixInsight](https://suite.astrocitas.com/DBXtract.html) |
 | **Siril** | [1.7](https://github.com/rahusga/dbxtract/releases/tag/siril-v1.7) | [Descarga directa](https://github.com/rahusga/dbxtract/releases/tag/siril-v1.7) · [Diferencias con 1.0.1 del catálogo](siril.md) |
-| **DSPX** | [1.7 · Beta 2](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.2) · DPL ≥ 0.4 | [Instalar o actualizar](dspx-es.md) · [Editor de coeficientes](dspx-es.md#editor-de-coeficientes) · [NGC 281](dspx-es.md#ngc-281) · [Beta 1 · DPL 0.3](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.1) |
+| **DSPX** | [1.7 · Beta 3](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.3) · Probada con Beta 61 / DPL 0.5 | [Instalar o actualizar](dspx-es.md) · [Reutilizar ajustes](dspx-es.md#reutilizar-ajustes) · [Beta 2](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.2) · [Beta 1 · DPL 0.3](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.1) |
 | **Aplicación independiente** | Prevista | Aún sin descarga |
 
 Las versiones de cada plataforma se publican por separado.

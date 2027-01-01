@@ -61,9 +61,9 @@ La versión 1.0.1 del repositorio de Siril tiene un flujo distinto. En la versi�
 
 Confirma linealidad y unidades, elige **Destination** y abre **Review extraction**. Cambiar solo el destino conserva la confirmación. Revisa las advertencias de registro y WCS. La salida se guarda en una carpeta numerada con un FITS Float32 por línea, sin heredar WCS. **Close** mantiene la vista actual. **Open in Siril** puede sustituirla tras pedir permiso.
 
-### DSPX 1.7 · Beta 2
+### DSPX 1.7 · Beta 3
 
-Abre en DSPX los másteres RGB ya registrados. Comprueba los nombres de las vistas y el sensor en el [formulario de DBXtract](dspx-es.md). Para NGC 281 usamos IMX 533, **Use custom coefficients** desmarcada, Adaptive with scaling y SO como referencia de ambas integraciones. Cierra el mensaje de resultados para abrir los documentos monocromos sin guardar. Consulta el [editor de coeficientes](dspx-es.md#editor-de-coeficientes) y la [comparación de los cuatro planos](dspx-es.md#ngc-281).
+Abre en DSPX los másteres RGB ya registrados. Comprueba los nombres de las vistas y el sensor en el [formulario de DBXtract](dspx-es.md). Para NGC 281 usamos IMX 533, **Use custom coefficients** desmarcada, Adaptive with scaling y SO como referencia de ambas integraciones. Cierra el mensaje de resultados para abrir los documentos monocromos sin guardar. Consulta el [editor de coeficientes](dspx-es.md#editor-de-coeficientes) y el [ejemplo de cuatro líneas](dspx-es.md#ngc-281).
 
 ### Integración de líneas compartidas
 

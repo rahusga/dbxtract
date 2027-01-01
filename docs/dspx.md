@@ -8,7 +8,7 @@ Extract up to four emission lines from one, two or three dual-band masters taken
 
 [Install](#install) · [Upgrade from Beta 2](#upgrade-from-beta-2) · [Reuse settings](#reuse-settings) · [Coefficient editor](#coefficient-editor) · [Astrometry](#astrometry) · [NGC 281](#ngc-281)
 
-[Releases](https://github.com/rahusga/dbxtract/releases) · [Beta 2](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.2) · [Beta 2 guide](https://github.com/rahusga/dbxtract/blob/dspx-v1.7-beta.2/docs/dspx.md) · [Beta 1 · DPL 0.3](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.1)
+[Download Beta 3](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.3) · [Beta 2](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.2) · [Beta 2 guide](https://github.com/rahusga/dbxtract/blob/dspx-v1.7-beta.2/docs/dspx.md) · [Beta 1 · DPL 0.3](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.1)
 
 ## What’s new in Beta 3
 
