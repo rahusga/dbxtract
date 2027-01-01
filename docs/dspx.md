@@ -1,142 +1,99 @@
 [DBXtract](../README.md) · [Español](dspx-es.md) · [Illustrated guide](guide.md) · [Research](research.md)
 
-# DBXtract 1.7 for DSPX — Beta 2
+# DBXtract 1.7 for DSPX — Beta 3
 
 **Developed by Raúl Hussein · Astrocitas**
 
-DBXtract estimates individual emission lines from dual-band images captured with a one-shot colour camera. Start with one open master for two lines, or combine up to three masters for Hα, OIII, SII and Hβ. Each line opens as a separate monochrome Float32 document in DSPX.
+Extract up to four emission lines from one, two or three dual-band masters taken with a one-shot colour (OSC) camera. DSPX opens a separate monochrome Float32 document for each line. **Save the images you want to keep.**
 
-[Download Beta 2](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.2) · [Upgrade from Beta 1](#upgrade-from-beta-1) · [Coefficient editor](#coefficient-editor) · [NGC 281](#ngc-281) · [Troubleshooting](#troubleshooting)
+[Install](#install) · [Upgrade from Beta 2](#upgrade-from-beta-2) · [Reuse settings](#reuse-settings) · [Coefficient editor](#coefficient-editor) · [Astrometry](#astrometry) · [NGC 281](#ngc-281)
 
-**New in Beta 2.** The native DPL 0.4 form lets you inspect and edit the spectral response of all 17 sensors. You can check changes before extraction and trace them in the results. The extraction formulas, factory profiles and sensor scaling factors are unchanged.
+[Releases](https://github.com/rahusga/dbxtract/releases) · [Beta 2](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.2) · [Beta 2 guide](https://github.com/rahusga/dbxtract/blob/dspx-v1.7-beta.2/docs/dspx.md) · [Beta 1 · DPL 0.3](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.1)
 
-**For standard processing, leave Use custom coefficients off.** Check the master names, sensor and checkbox every time you open the form. DSPX can recall previous edits.
+## What’s new in Beta 3
+
+DBXtract adds a help link in the form, English and Spanish runtime messages, a short summary and a more compact technical Log. You can proceed with the selected profile when it differs from a single identified sensor. Each line can inherit a plate solution if the checks pass. **The extraction algorithm, all 17 profiles and the factory scaling factors are unchanged from Beta 2.**
 
 ## Install
 
-- **DSPX 1.0.0 Beta 59** is the first documented build with the required table and presets. Use a build providing DSPX Python Library (DPL) 0.4 or later and a licence or active trial that allows new documents. For DPL 0.3 use [Beta 1](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.1) with its [original instructions](https://github.com/rahusga/dbxtract/blob/2bd1ed1073e05cefb0f5a8c9065d91b61b087c84/docs/dspx.md).
-- The script requires Python 3.9 or later and NumPy. Check **Edit → Preferences → Scripts** and keep **Run scripts in safe mode** enabled. DSPX supplies the `dspx` module. See [Python setup](https://www.deepskycolors.com/astro/docs/tools/DSPX/main/scripts-and-python.html#setting-up-python). No Siril installation, AI assistant or build step is needed.
+**Tested and recommended** — DSPX 1.0.0 Beta 61 on Windows with DPL 0.5 and safe mode enabled. The script declares Python ≥ 3.9 and DSPX Python Library (DPL) ≥ 0.4. You need NumPy and an active licence or trial allowing new documents. Beta 3 has not been tested with DPL 0.4. Checking that at least one input is selected in the form and copying a plate solution require DPL 0.5 features.
 
-1. Download **DBXtract-DSPX-1.7-beta.2.zip** and **SHA256SUMS.txt** from the release assets. The automatic GitHub source archives contain the documentation site. Choose the DSPX ZIP even if you have the Siril script with the same filename.
-2. On Windows, open PowerShell in the download folder and run `Get-FileHash -Algorithm SHA256 .\DBXtract-DSPX-1.7-beta.2.zip`. Compare the digest with the downloaded checksum. If it differs, stop and download a clean copy.
-3. Extract the complete ZIP into a new folder you control. Keep the README, source, licence and notices with it.
-4. Open **Scripts → Scripts… → Add Folder…** and select **only the extracted Script folder**. [DSPX trusts that folder](https://www.deepskycolors.com/astro/docs/tools/DSPX/main/scripts-and-python.html#our-own-script-folders), its subfolders and future changes. Keep downloads, previous versions and unrelated scripts elsewhere.
-5. Refresh the panel and open **My scripts → Script → Narrowband → DBXtract 1.7 Beta 2**. Leave arguments empty. To try it once without registering a folder, use **Scripts → Run Script File…** and select `Script/DBXtract.py`. Check the file before approving it.
+1. Download **DBXtract-DSPX-1.7-beta.3.zip** and **SHA256SUMS.txt** from the release assets. GitHub’s automatic “Source code” archives contain the documentation site.
+2. In your downloads folder, run `Get-FileHash -Algorithm SHA256 .\DBXtract-DSPX-1.7-beta.3.zip` in PowerShell. Compare all 64 characters with the checksum file. Stop if they differ.
+3. Extract the entire ZIP into a new folder outside any trusted folders. Check Python and NumPy under **Edit → Preferences → Scripts**. Keep safe mode enabled.
+4. Open **Scripts → Run Script File…** and select `Script/DBXtract.py` with no arguments. Check that the title reads **DBXtract 1.7 Beta 3**. If DSPX asks for approval, check the script’s SHA-256 first.
 
-Expected SHA-256 of `Script/DBXtract.py`
+`8bc58731fea23543421b1d5dfca9af8883b24ecc5d0c62c0b86d0feeb3bd4de1`
 
-`254cc39cc7a2b414332e28b3d6f1571d04080c5b95a8816a5ddfdd5b33e585bf`
+### Upgrade from Beta 2
 
-### Upgrade from Beta 1
+Close the old script and follow the steps above without overwriting Beta 2. If you run scripts directly, select the new file. Avoid **Recent Scripts** when switching versions or reviewing settings. It can repeat a run without displaying the form.
 
-Close the running script. Verify Beta 2 and extract it **outside the old trusted folder**. Keep the old copy for rollback. In the Scripts panel, select the old dedicated folder and choose **Remove Folder**. Add the new **Script** folder, refresh and check that the title reads **DBXtract 1.7 Beta 2**. If you run scripts directly, simply select the new file. Avoid Recent Scripts when switching versions.
+If you registered a dedicated folder, remove its entry from **Scripts → Scripts…**, add only the new **Script** folder and refresh the list. DSPX also trusts its subfolders and future changes. To return to [Beta 2](https://github.com/rahusga/dbxtract/releases/tag/dspx-v1.7-beta.2), switch folders or open the earlier file directly.
 
-## Choose your masters
+## First extraction
 
-Open **linear, demosaiced RGB** masters from the same sensor. Use distinct view names. Register multiple masters to the same pixel grid before extraction, including HO + SH. Matching dimensions do not guarantee registration.
+Open linear, demosaiced RGB views from the same sensor, either UInt16 or Float32. Samples must be finite and between 0 and 1 when they reach the script. **Register the masters to the same pixel grid** before combining them. Matching dimensions alone do not ensure alignment. Use short, distinct names.
+
+| Field | Filter | Lines |
+| --- | --- | --- |
+| HO | Hα + OIII | Hα and OIII |
+| SO | SII + OIII | SII and OIII |
+| SH | SII + Hβ | SII and Hβ |
 
 ![NGC 281 masters in DSPX, from left to right, HO, SO and SH](../assets/dspx/masters.webp)
 
-*Left to right, HO, SO and SH. Assign each view by the filter used for that master.*
+1. Match each master to its filter. Leave unused fields set to **None**. HO alone gives you Hα and OIII.
+2. Check **Sensor**. The default is IMX 571. Leave **Use custom coefficients** off for factory values.
+3. Under **Shared line method**, start with **Adaptive with scaling**. **Weighted by mean** gives more weight to the higher mean. **Average** gives both estimates equal weight.
+4. Click **Run**. Read the summary and close it so DSPX can open the results. Save each view you need. DSPX may add suffixes to the names.
 
-| Field | Filter pair | What it contributes |
-| --- | --- | --- |
-| HO | Hα + OIII | Hα and an OIII estimate |
-| SO | SII + OIII | SII and OIII estimates |
-| SH | SII + Hβ | An SII estimate and Hβ |
+HO + SO combines the two OIII estimates. SO + SH combines the two SII estimates. With all three masters, both integrations use SO as the reference. HO + SH gives all four lines without integration.
 
-Open the **normal form**, check the three names and leave unused fields empty. Recent Scripts can skip the form. A saved name may now refer to another image, or a missing optional view may look like an empty selection. If in doubt, reset the form and reselect the masters.
+## Sensor and camera
 
-### Sensor
+If your sensor is missing from the list, you can choose an approximate profile. Line separation may be less accurate. Check the sensor before running. The Beta 61 form does not display a live mismatch warning.
 
-**Select the sensor before editing.** The initial profile is IMX 571. DSPX may remember your last choice. Missing camera information can leave a wrong selection undetected.
-
-The 17 factory profiles are IMX 571, IMX 533, IMX 585, IMX 294, IMX 183, IMX 071, IMX 410, IMX 178, IMX 455, IMX 094, IMX 462, IMX 662, IMX 678, IMX 676, IMX 366, IMX 193 and KAF 8300.
-
-The sensor coefficients were calculated from the manufacturers’ quantum efficiency curves.
+- If SO and SH identify IMX 533 and you select IMX 571, with no other sensor identified, DBXtract warns you in the Log before reading pixels and applies IMX 571 without an extra prompt. The summary identifies both profiles.
+- If camera data is missing or unrecognised, check your capture equipment. If an RGB image has a Bayer tag, confirm that it has been demosaiced.
+- If different masters identify different sensors or one master has conflicting sensor tags, the run stops. Check the images and their metadata.
 
 ### Coefficient editor
 
-Expand **Sensor coefficients** to inspect the 3 × 4 table. Each row represents a colour channel. Each column represents an emission line. For example, the IMX 533 factory profile looks like this.
+Choose the sensor before editing. Expand **Sensor coefficients**. The three rows are R, G and B. The columns are OIII, Hα, SII and Hβ. Only edit the response if you have a technical reason to do so. One cell can affect two lines.
 
-| Channel | OIII | Hα | SII | Hβ |
-| --- | ---: | ---: | ---: | ---: |
-| R | 0.04 | **0.80** | 0.71 | 0.04 |
-| G | 0.92 | 0.12 | 0.13 | 0.82 |
-| B | 0.50 | 0.04 | 0.06 | 0.67 |
+- Enable **Use custom coefficients**, enter values from 0 to 1 with up to two decimal places and press Tab. When you run the script, review the views and effective changes. G/Hβ and B/Hβ are for information only. **Cancel** at the confirmation prompt stops the run before pixels are read.
+- Turning editing off applies factory values even if the table still shows dimmed edits. With IMX 533, a dimmed 0.78 for R/Hα leaves the factory value of 0.80 in effect.
+- Changing sensors resets all twelve cells and turns editing off. If DSPX asks, confirm replacement only if you want to discard your edits. Resetting the defaults restores the entire form.
 
-**Edit only when you have a technical reason.** Changing one response can alter the separation of two lines. For example, in an HO master the R/Hα value affects both Hα and OIII. A valid number can still give a physically misleading result. Keep a record of your settings.
+## Reuse settings
 
-1. Select the sensor. Enable **Use custom coefficients**. Enter a value from 0 to 1 with up to two decimal places. Follow the decimal separator shown by DSPX and press Tab to finish editing.
-2. Check which values apply. HO uses both the OIII and Hα columns. SO uses OIII and SII. SH uses G/OIII, B/OIII and R/Hβ. G/Hβ and B/Hβ are for reference only. The results list unused edits separately.
-3. Press **Run** once. If an edit applies, check the image names, sensor and each old and new value. Choose **Use changes** only if all match. Cancelling at this point stops before pixel reading.
+DSPX Beta 61 manages settings through **File** in the form. Choose **Save Settings As…** to create a `.dspxscript` file. To reuse compatible Beta 2 settings, open Beta 3 first and choose **Open Settings…**. You can also choose **Keep on Workspace** and double-click the icon to reopen it. Save a file to move your settings or keep them across sessions.
 
-**To use factory values once**, clear the checkbox. The dimmed table may still show edits. **To discard edits**, change the sensor and select yours again. DPL also specifies that picking the same sensor again reloads its preset. This restores all 12 cells and switches editing off. **Reset to Defaults** resets the entire form, including the initial IMX 571 selection.
+**Select the images again.** The image fields reopen empty. Check the script file, sensor, method, checkbox and all twelve cells. DSPX can number workspace icons in a way that looks like a version number.
 
-On reopening the form, DSPX can remember the sensor, checkbox and edited table. Treat this as a convenience. Keep your own record if you need to repeat a setting after a restart.
+## Results and Log
 
-### Shared line method
+The form labels remain in English. DBXtract uses the DSPX language for English or Spanish runtime messages and falls back to English. DSPX provides the controls and the Log and automatically echoes the dialogs.
 
-HO + SO combines OIII. SO + SH combines SII. With all three inputs, each pair is integrated independently using the same method and SO as reference. With one master or HO + SH, no line is shared.
+- **Information** — The lines have been sent. Check the Log for inputs, settings, sources and delivery details.
+- **Warning** — Review the profile, alignment or plate solution warnings before using the images.
+- **Error** — Check the cause and the open views. If delivery stopped partway through, some results may already be open. Check before repeating a run.
 
-| Method | When to use it |
-| --- | --- |
-| **Adaptive with scaling** | Default. Start here when the two estimates differ in level or spread. Inspect the background and stars. |
-| **Weighted by mean** | Gives more weight to the higher mean. A bright background can influence the result. |
-| **Average** | Gives both estimates equal weight. Useful when the scales are similar. |
+FITS `HISTORY` cards identify the profile, sources, reference and integration method where applicable. They also record effective edits for the run and any profile mismatch. For example, `r2=0.78` denotes R/Hα. DSPX keeps a separate undo history.
 
-## Read the results
+## Astrometry
 
-The result message lists each line, its sources and its reference. Read any warnings before closing it. **Opening pending** means the requests have been sent. Closing the message allows DSPX to open the documents.
+A WCS solution maps pixels to sky coordinates. Registration, cropping, rotation or resampling can leave a solution out of date. Check each solution after transforming the image. DBXtract does not register or plate-solve the masters.
 
-Look for `DBXtract_HA`, `DBXtract_OIII`, `DBXtract_SII` and `DBXtract_HB` as applicable. DSPX may add suffixes to avoid duplicate names. Use screen stretch to examine faint detail while keeping the pixels linear. Save the images you need before closing them. No intermediate folder or automatic save is required. The reference identifies the source used for a line. Outputs do not inherit an astrometric solution (WCS).
+A single-source line can inherit its master’s solution. For an integrated line, DBXtract requests a copy from SO only if both solutions pass the checks and agree. Missing or rejected solutions, unverified registration or a failed copy can leave a line without WCS. Check alignment if solutions disagree. Agreement does not guarantee absolute accuracy.
 
-![Beta 2 reports a change to R/Hα on one HO master](../assets/dspx/custom-results.png)
-
-*Example only. The change from 0.80 to 0.78 illustrates how to check the applied value. The warning concerns missing camera information.*
-
-Each output records the edits applied across the run in its FITS `HISTORY` metadata. For example, `r2=0.78` means red, column 2 (Hα). Column numbers run from 1 to 4 in table order. These entries are separate from the undo history of an open view.
+**Prefer XISF to preserve distortion models.** In a test with an earlier Beta 3 build and one HO master in DSPX Beta 61, Hα and OIII retained the full model when reopened as XISF. FITS retained only the linear TAN component. Check the solution when the result opens and again after reopening the saved file.
 
 ## NGC 281
 
-![Results for NGC 281 with IMX 533, four lines and both integrations referenced to SO](../assets/dspx/results.png)
-
-*Earlier factory run on DSPX Beta 52. HO had no camera tag. SO and SH retained Bayer tags after demosaicing. The four output views opened after the message closed.*
-
-Three registered **2759 × 2712** masters, HO, SO and SH, were processed with the **IMX 533** factory profile and **Adaptive with scaling**.
-
-| Line | Inputs | Reference | Identical Float32 values |
-| --- | --- | --- | ---: |
-| Hα | HO | HO | 7,482,408 |
-| OIII | HO + SO | SO | 7,482,408 |
-| SII | SO + SH | SO | 7,482,408 |
-| Hβ | SH | SH | 7,482,408 |
-
-**All 29,929,632 Float32 samples matched the earlier DSPX result bit for bit.** The earlier planes had matched Siril Beta 3. All samples were finite. The comparison used the linear pixel planes in the same row order. FITS headers can differ.
+In an earlier Beta 3 build, with three registered 2759 × 2712 masters, factory IMX 533 settings and Adaptive with scaling, all 29,929,632 Float32 samples across the four lines matched the earlier reference. With this build, the same masters and a deliberately selected IMX 571 profile, all four lines matched the reference for that profile. This checks profile selection. We do not recommend IMX 571 for an IMX 533 camera. These checks cover only the cases tested.
 
 ![NGC 281 in DSPX with Hα and SII on the top row and OIII and Hβ on the bottom row](../assets/dspx/masters_results.webp)
 
-*DSPX displays Hα and SII on the top row and OIII and Hβ on the bottom row. The screen stretch reveals faint structures. The comparison used the original linear values.*
-
-### What was tested
-
-Beta 2 ran in safe mode on Windows with DSPX 1.0.0 Beta 59 and DPL 0.4. Alongside the factory comparison above, a single change to R/Hα on a synthetic HO master with IMX 533 gave the predicted Hα and OIII values. These checks cover those configurations only. They do not establish physical accuracy or certify other sensors, edits, input combinations, methods, host builds or operating systems.
-
-## Troubleshooting
-
-| Symptom | What to check |
-| --- | --- |
-| Unexpected edit or name | Cancel the confirmation. Open the normal form and select the masters and sensor again. |
-| Invalid divisor | The selected values cannot be used together. Restore the factory profile and review your changes. |
-| Missing view or invalid input | Reopen the form and choose distinct RGB UInt16 or Float32 masters. Pixel values supplied to the script must be finite and in [0, 1]. Check dimensions and registration. |
-| Sensor mismatch | A recognised conflict stops the run. Check the camera and profile. If the camera is unknown or missing, verify it independently. |
-| Bayer information in RGB | Check that demosaicing is complete. A historical tag can survive conversion to RGB. Do not select a raw CFA image. |
-| Memory warning | Close unrelated images or use a smaller common crop. The tested DPL allows up to 64 script-owned images totalling 4 GiB and 64 submitted images totalling 4 GiB per run. Copies and temporary arrays also need RAM. The estimate cannot guarantee the actual peak. |
-| Missing output after an interruption | Close the results message, inspect the Log, licence and open views before retrying. Some documents may have arrived. |
-| Coordinates missing | Solve the output separately if you need WCS. |
-
-## Roll back or remove
-
-Close the script. Remove the dedicated folder from the panel and refresh. Files remain on disk. To roll back, add the saved Beta 1 **Script** folder and refresh. A one-off run needs no folder removal. Recent entries and approvals may remain.
-
-The ZIP includes the editable source, a builder, notices and the GPL-3.0-or-later licence text. For support, include the DSPX version, operating system, sensor, edited cells, filter pairs, method and exact message. Remove personal paths and private image data.
+The ZIP includes editable source, the builder, notices and the GPL-3.0-or-later licence.
